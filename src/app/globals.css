@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "../styles/neural.css";
+@import "../styles/bio.css";
+@import "../styles/intel.css";
+@import "../styles/logs.css";
+@import "../styles/link.css";

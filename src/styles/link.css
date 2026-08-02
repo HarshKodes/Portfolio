@@ -1,0 +1,50 @@
+.link-bg {
+    background-color: #131313;
+    background-image:
+        radial-gradient(at 0% 0%, rgba(173, 198, 255, 0.08) 0, transparent 50%),
+        radial-gradient(at 100% 0%, rgba(233, 179, 255, 0.08) 0, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(255, 181, 149, 0.08) 0, transparent 50%),
+        radial-gradient(at 0% 100%, rgba(75, 142, 255, 0.08) 0, transparent 50%);
+}
+
+.pixel-grid {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 0);
+    background-size: 32px 32px;
+}
+
+.link-mac-glass {
+    background: rgba(28, 27, 27, 0.4);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 1rem;
+}
+
+.mac-input {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.mac-input:focus {
+    background: rgba(255, 255, 255, 0.06);
+    border-color: #adc6ff;
+    box-shadow: 0 0 0 4px rgba(173, 198, 255, 0.15);
+    outline: none;
+}
+
+.mac-button {
+    background: linear-gradient(180deg, #4b8eff 0%, #005bc1 100%);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    transition: transform 0.1s ease;
+}
+
+.mac-button:active {
+    transform: scale(0.98);
+}
+
+.traffic-light {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}

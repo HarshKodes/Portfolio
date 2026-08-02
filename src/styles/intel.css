@@ -1,0 +1,16 @@
+.glass-panel {
+    background: rgba(24, 24, 27, 0.4);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+.segmented-bar div {
+    width: 8px;
+    height: 100%;
+    margin-right: 3px;
+    border-radius: 1px;
+    transition: all 0.3s ease;
+}
+.mac-border {
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
